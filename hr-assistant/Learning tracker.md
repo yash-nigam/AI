@@ -292,3 +292,49 @@ Covers the recording through the Swiggy MCP setup. Timestamps are removed, and t
 23. **Two ways to use a remote MCP server.** Your app can connect to the server, list tools at runtime, and execute them itself. Alternatively, the LLM provider can call the MCP server directly, and your app only passes the server details.
 24. **Authentication.** A token is needed to connect to the MCP server. The presenter copied one from a live session into a `.env` file. Providers shorten token expiry after abuse, so this approach should not be used in production.
 25. **Next step.** Write a Python script with an MCP client that connects to a public MCP server, lists its tools, and calls one. Starter code was generated with ChatGPT and still needs to be checked.
+
+
+---
+
+## 21. Deciding When to Look Up Documents
+
+- To do: make sure the RAG pipeline does not run on every run
+- How do we decide whether a lookup in the document is needed?
+- We will add another tool for the lookup inside the RAG system
+  - The LLM will check whether a lookup is needed
+  - For any policy-related question, the LLM will be directed to look inside the RAG pipeline
+- `when_to_lookup` *(incomplete note)*
+
+## 22. MCP and Agents as Tools
+
+- Integrate the Swiggy MCP server
+- Launching another agent is also a tool
+
+---
+
+## Assignment 4: Leave Management System
+
+### Problem Statement
+
+- Create a leave system that lets me apply for leave and sends an email to the manager
+
+### Data Sources
+
+- The number of leaves I have should be read from the database
+- More information can be read from the policy
+- Manager data is stored in the database
+
+### Tools to Define
+
+- A tool to get the logged-in user's details
+- A tool to get the leave balance
+- A tool to send an email to the manager, with the manager's email address, subject, and body
+- A tool to record a leave entry
+
+### Operations
+
+- Apply for leave
+- List leaves
+- List details
+
+
