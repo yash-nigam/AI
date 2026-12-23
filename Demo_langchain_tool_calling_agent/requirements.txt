@@ -1,0 +1,20 @@
+# Install with:  pip install -r requirements.txt
+
+# Core: LangChain v1 (create_agent) and the libraries it builds on
+langchain>=1.0
+langchain-core>=1.0
+langgraph>=1.0
+
+# Model providers (pick PROVIDER in the scripts; install at least the one you use)
+langchain-groq          # PROVIDER = "groq"   (default)
+langchain-google-genai  # PROVIDER = "gemini"
+langchain-openai        # PROVIDER = "openai"
+
+# Loads API keys from the .env file
+python-dotenv
+
+# Uses the Windows certificate store for HTTPS (fixes CERTIFICATE_VERIFY_FAILED)
+truststore
+
+# Lets agent.get_graph().draw_ascii() draw the graph as text
+grandalf
