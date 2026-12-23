@@ -1,0 +1,21 @@
+# Secrets: keep real keys out of git (.env.example is the shareable template)
+.env
+.env.*
+!.env.example
+
+# Vector store built by index_documents.py (rebuild it locally)
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

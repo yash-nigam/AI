@@ -1,0 +1,20 @@
+﻿# Install with: pip install -r requirements.txt
+
+# Used by both embeddings_cosine_similarity_demo.py and chunking_demo.py
+sentence-transformers   # embedding model + CrossEncoder reranker (also installs torch + transformers)
+numpy                   # dot product / norm for cosine similarity
+
+# chunking_demo.py
+langchain-text-splitters  # Recursive, Markdown-header and token splitters
+
+# index_documents.py / rag_similarity_search.py / rag_rerank.py
+langchain                 # core LangChain package
+langchain-huggingface     # HuggingFaceEmbeddings wrapper
+langchain-chroma          # Chroma vector store
+langchain-openai          # ChatOpenAI (the LLM)
+python-dotenv             # loads OPENAI_API_KEY from .env
+
+# Mini_Project_Chat_with_PDF/
+langchain-community       # PyPDFLoader
+pypdf                     # PDF parsing used by PyPDFLoader
+gradio                    # web UI (app.py)
