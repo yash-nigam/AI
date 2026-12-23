@@ -33,7 +33,7 @@ htmlcov/
 .ipynb_checkpoints/
 
 # Generated output (e.g. agent graph images)
-*.png
+#*.png
 *.log
 
 # Editors / IDEs
